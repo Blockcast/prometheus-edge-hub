@@ -3,8 +3,8 @@
 # This source code is licensed under the MIT license found in the
 # LICENSE file in the root directory of this source tree.
 
-# Go >= 1.26.10 and Alpine >= 3.23 clear the Harbor findings in BLO-57022.
-FROM golang:1.26.11-alpine3.23 AS go
+# Go >= 1.26.12 and Alpine >= 3.23 clear the Harbor findings in BLO-57022 and BLO-61217.
+FROM golang:1.26.12-alpine3.24 AS go
 
 # Use public go modules proxy
 ENV GOPROXY https://proxy.golang.org
